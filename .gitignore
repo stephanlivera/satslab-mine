@@ -1,0 +1,26 @@
+# Local output
+screenshots/
+test-results/
+*.log
+__pycache__/
+*.pyc
+node_modules/
+
+# Working files of the build session
+.claude/
+.claude-*.json
+.prompt-*.txt
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Never commit secrets or private material
+.env
+.env.*
+*.pem
+*.key
